@@ -9,6 +9,8 @@ from trivela import TrivelaClient
 from trivela.models import Campaign, CampaignCreate, CampaignListResponse, CampaignUpdate
 
 
+import utils.transport
+import utils.session
 CAMPAIGN_FIXTURE = {
     "id": "c1",
     "name": "Test Campaign",
